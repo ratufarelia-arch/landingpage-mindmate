@@ -26,7 +26,7 @@
 
     <header class="sticky top-0 z-50 w-full bg-[#F9F9FF]/95  border-b border-slate-100">
         <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between relative">
-            
+
 
             <div class="flex items-center gap-3 z-50">
                 <div class="w-10 h-10 flex items-center justify-center rounded-xl overflow-hidden">
@@ -49,7 +49,7 @@
             </nav>
 
             <div class="hidden md:flex items-center gap-4 text-sm font-medium">
-                <a href="#" class="text-[#6C5CE7] hover:text-[#5b4cc4] rounded-xl transition py-2.5 px-5 shadow-sm shadow-purple-200">Sign in</a>
+
                 <a href="#" class="bg-[#6C5CE7] text-white py-2.5 px-5 rounded-xl hover:bg-[#5b4cc4] transition shadow-sm shadow-purple-200">Download</a>
             </div>
 
@@ -64,7 +64,7 @@
 
     <section class="max-w-7xl mx-auto px-6 pt-8 md:pt-16 pb-16 md:pb-24 flex flex-col md:flex-row items-center gap-10 w-full box-border relative">
 
-        
+
         <div class="w-full md:w-1/2 text-center md:text-left order-1 relative z-10">
             <h1 class="text-3xl sm:text-4xl md:text-4xl font-bold text-[#111111] leading-tight mb-4">
                 Turn Your Tasks Into <br class="hidden sm:block">
@@ -78,9 +78,7 @@
                 <a href="#" class="w-full sm:w-auto px-6 py-3 text-white bg-[#6C5CE7] rounded-xl font-medium text-center hover:bg-[#5b4cc4] transition shadow-md shadow-purple-200 flex items-center justify-center gap-1">
                     Download <i class="fa-solid fa-chevron-right text-xs ml-1"></i>
                 </a>
-                <a href="#" class="w-full sm:w-auto px-6 py-3 text-[#6C5CE7] border border-[#6C5CE7]/30 bg-white rounded-xl font-medium text-center hover:bg-slate-50 transition">
-                    Sign in
-                </a>
+
             </div>
         </div>
 
@@ -218,7 +216,7 @@
                 <div>
                     <div class="flex items-center gap-3 mb-3">
                         <div class="w-12 h-12 bg-slate-200 rounded-full overflow-hidden shrink-0">
-                            <img src="https://i.pravatar.cc/100?img=11" alt="Evan" class="w-full h-full object-cover">
+                            <img src="{{ asset('images/evan.jpeg') }}" alt="Evan" class="w-full h-full object-cover">
                         </div>
                         <div>
                             <h4 class="font-bold text-base text-slate-800 leading-tight">Evan</h4>
@@ -233,7 +231,7 @@
                 <div>
                     <div class="flex items-center gap-3 mb-3">
                         <div class="w-12 h-12 bg-slate-200 rounded-full overflow-hidden shrink-0">
-                            <img src="https://i.pravatar.cc/100?img=26" alt="Karinn" class="w-full h-full object-cover">
+                            <img src="{{ asset('images/karina.jpeg') }}" alt="Karin" class="w-full h-full object-cover">
                         </div>
                         <div>
                             <h4 class="font-bold text-base text-slate-800 leading-tight">Karinn</h4>
@@ -248,7 +246,7 @@
                 <div>
                     <div class="flex items-center gap-3 mb-3">
                         <div class="w-12 h-12 bg-slate-200 rounded-full overflow-hidden shrink-0">
-                            <img src="https://i.pravatar.cc/100?img=33" alt="Nicho" class="w-full h-full object-cover">
+                            <img src="{{ asset('images/nicho.jpeg') }}" alt="Nicho" class="w-full h-full object-cover">
                         </div>
                         <div>
                             <h4 class="font-bold text-base text-slate-800 leading-tight">Nicho</h4>
@@ -263,7 +261,7 @@
                 <div>
                     <div class="flex items-center gap-3 mb-3">
                         <div class="w-12 h-12 bg-slate-200 rounded-full overflow-hidden shrink-0">
-                            <img src="https://i.pravatar.cc/100?img=47" alt="Reiy" class="w-full h-full object-cover">
+                            <img src="{{ asset('images/reiy.jpeg') }}" alt="Reiy" class="w-full h-full object-cover">
                         </div>
                         <div>
                             <h4 class="font-bold text-base text-slate-800 leading-tight">Reiy</h4>
